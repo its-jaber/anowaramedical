@@ -43,6 +43,7 @@ export const business = {
     title: "Chief Consultant, Pathology",
     blurb:
       "Prof. Dr. Mohammad Golam Mostafa leads pathology reporting at Anowara Medical Services, bringing decades of specialist experience in cytology and histopathology to every case that passes through our lab.",
+    photo: "/images/team/mohammad-golam-mostafa.jpg",
   },
   // TODO: client to provide real names, titles and photos — do not invent.
   directors: [

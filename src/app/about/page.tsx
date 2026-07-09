@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { GraduationCap, Stethoscope, Target, History } from "lucide-react";
+import Image from "next/image";
+import { GraduationCap, Target, History } from "lucide-react";
 import Section, { SectionHeading } from "@/components/ui/Section";
 import Container from "@/components/ui/Container";
 import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
@@ -66,9 +67,14 @@ export default function AboutPage() {
       <Section id="consultant" className="bg-primary-900 text-white scroll-mt-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <Reveal className="lg:col-span-4 flex justify-center lg:justify-start">
-            <div className="h-48 w-48 sm:h-56 sm:w-56 rounded-2xl bg-primary-800 border border-white/10 flex items-center justify-center">
-              {/* TODO: client to provide a real professional photo of the Chief Consultant */}
-              <Stethoscope size={64} className="text-primary-300" />
+            <div className="h-48 w-48 sm:h-56 sm:w-56 rounded-2xl bg-primary-800 border border-white/10 overflow-hidden relative shrink-0">
+              <Image
+                src={business.consultant.photo}
+                alt={business.consultant.name}
+                fill
+                sizes="(min-width: 640px) 14rem, 12rem"
+                className="object-cover"
+              />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-8">

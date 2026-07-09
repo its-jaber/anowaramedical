@@ -1,4 +1,5 @@
-import { GraduationCap, Stethoscope } from "lucide-react";
+import Image from "next/image";
+import { GraduationCap } from "lucide-react";
 import Section from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import Badge from "@/components/ui/Badge";
@@ -11,9 +12,14 @@ export default function ConsultantHighlight() {
       <Reveal className="rounded-2xl bg-primary-900 text-white overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-8 sm:p-12">
           <div className="lg:col-span-4 flex justify-center lg:justify-start">
-            <div className="h-40 w-40 sm:h-48 sm:w-48 rounded-2xl bg-primary-800 border border-white/10 flex items-center justify-center">
-              {/* TODO: client to provide a real professional photo of the Chief Consultant */}
-              <Stethoscope size={56} className="text-primary-300" />
+            <div className="h-40 w-40 sm:h-48 sm:w-48 rounded-2xl bg-primary-800 border border-white/10 overflow-hidden relative shrink-0">
+              <Image
+                src={business.consultant.photo}
+                alt={business.consultant.name}
+                fill
+                sizes="(min-width: 640px) 12rem, 10rem"
+                className="object-cover"
+              />
             </div>
           </div>
           <div className="lg:col-span-8">
